@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+  <div class="screen" id="screen-welcome">
+    <div class="card">
+      <div class="emoji-circle">🧠</div>
+      <h1>Quiz Time</h1>
+      <p>10 questions · 30s per question</p>
+      <button class="btn btn-primary" id="btn-start">Start Quiz</button>
+    </div>
+  </div>
+
+  <div class="screen hidden" id="screen-question">-
+    <div class="card">
+
+      <div class="header">
+        <span class="badge" id="q-label">Question 1/10</span>
+        <span class="badge timer" id="timer-text">30s</span>
+      </div>
+
+      <div class="progress-bar">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+
+      <p class="question" id="question-text">Question goes here?</p>
+
+      <div class="options" id="options-grid">
+        <button class="option" id="opt-0">Option A</button>
+        <button class="option" id="opt-1">Option B</button>
+        <button class="option" id="opt-2">Option C</button>
+        <button class="option" id="opt-3">Option D</button>
+      </div>
+
+      <div class="footer">
+        <button class="btn btn-secondary" id="btn-skip">Skip</button>
+        <button class="btn btn-primary" id="btn-next">Next</button>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="screen hidden" id="screen-result">
+    <div class="card">
+      <div class="emoji-circle" id="result-emoji">🎉</div>
+      <h2 id="result-title">Great Job!</h2>
+
+      <div class="score-box">
+        <span id="score-num">0</span>
+        <small>out of 10</small>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <span id="correct-num" class="text-correct">0</span>
+          <label>Correct</label>
+        </div>
+        <div class="stat">
+          <span id="wrong-num" class="text-wrong">0</span>
+          <label>Wrong</label>
+        </div>
+        <div class="stat">
+          <span id="skipped-num" class="text-skip">0</span>
+          <label>Skipped</label>
+        </div>
+      </div>
+
+      <button class="btn btn-primary" id="btn-restart">Play Again</button>
+    </div>
+  </div>
+
+  <script src="JS/script.js"></script>
+</body>
+</html>
